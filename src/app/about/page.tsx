@@ -90,7 +90,7 @@ export default function AboutPage() {
           buttonAnimation="slide-up"
           mediaItems={[
             {
-              imageSrc: "http://img.b2bpic.net/free-photo/positive-female-school-teacher-helping-curly-haired-girl-her-task_74855-16429.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/positive-female-school-teacher-helping-curly-haired-girl-her-task_74855-16429.jpg?_wi=2",
               imageAlt: "Bank Street School classroom with engaged students",
             },
           ]}
@@ -132,21 +132,21 @@ export default function AboutPage() {
               id: 1,
               title: "Student-Centered Approach",
               description: "Each child is unique. We design our curriculum and teaching methods to honor individual learning styles, interests, and developmental stages.",
-              imageSrc: "http://img.b2bpic.net/free-photo/young-adults-with-social-media-addiction_23-2149324635.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/young-adults-with-social-media-addiction_23-2149324635.jpg?_wi=2",
               imageAlt: "Student-centered learning environment",
             },
             {
               id: 2,
               title: "Community & Belonging",
               description: "We create a warm, inclusive environment where every child, family, and staff member feels valued, heard, and supported in their journey.",
-              imageSrc: "http://img.b2bpic.net/free-photo/happy-girl-enjoying-park-with-her-sisters_23-2147840654.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/happy-girl-enjoying-park-with-her-sisters_23-2147840654.jpg?_wi=2",
               imageAlt: "Community gathering and belonging",
             },
             {
               id: 3,
               title: "Critical Thinking & Creativity",
               description: "We encourage children to question, explore, create, and solve problems in ways that develop independent thought and imagination.",
-              imageSrc: "http://img.b2bpic.net/free-photo/teacher-with-students-doing-homework_1098-850.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/teacher-with-students-doing-homework_1098-850.jpg?_wi=2",
               imageAlt: "Students engaged in critical thinking",
             },
           ]}
