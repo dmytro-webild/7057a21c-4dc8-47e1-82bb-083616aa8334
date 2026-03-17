@@ -100,15 +100,15 @@ export default function HomePage() {
           buttonAnimation="slide-up"
           mediaItems={[
             {
-              imageSrc: "http://img.b2bpic.net/free-photo/positive-female-school-teacher-helping-curly-haired-girl-her-task_74855-16429.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/positive-female-school-teacher-helping-curly-haired-girl-her-task_74855-16429.jpg?_wi=1",
               imageAlt: "Modern classroom with students engaged in collaborative learning",
             },
             {
-              imageSrc: "http://img.b2bpic.net/free-photo/kids-exploring-together-nature_23-2149002874.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/kids-exploring-together-nature_23-2149002874.jpg?_wi=1",
               imageAlt: "Students exploring nature and outdoor education",
             },
             {
-              imageSrc: "http://img.b2bpic.net/free-photo/children-paint-eggs-mother-teaches-children-sitting-white-table_1157-46104.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/children-paint-eggs-mother-teaches-children-sitting-white-table_1157-46104.jpg?_wi=1",
               imageAlt: "Children engaged in creative arts and hands-on learning",
             },
           ]}
@@ -150,21 +150,21 @@ export default function HomePage() {
               id: 1,
               title: "Student-Centered Learning",
               description: "We prioritize each child's individual growth, learning style, and interests. Students are active participants in their education, not passive recipients.",
-              imageSrc: "http://img.b2bpic.net/free-photo/young-adults-with-social-media-addiction_23-2149324635.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/young-adults-with-social-media-addiction_23-2149324635.jpg?_wi=1",
               imageAlt: "Teachers engaging students in discussion-based learning",
             },
             {
               id: 2,
               title: "Strong Community",
               description: "Our vibrant school community brings together families, educators, and staff who share a commitment to excellence and belonging for every child.",
-              imageSrc: "http://img.b2bpic.net/free-photo/happy-girl-enjoying-park-with-her-sisters_23-2147840654.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/happy-girl-enjoying-park-with-her-sisters_23-2147840654.jpg?_wi=1",
               imageAlt: "School community event with families gathering together",
             },
             {
               id: 3,
               title: "Experienced Educators",
               description: "Our faculty are passionate, dedicated professionals with deep expertise in progressive education and child development.",
-              imageSrc: "http://img.b2bpic.net/free-photo/teacher-with-students-doing-homework_1098-850.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/teacher-with-students-doing-homework_1098-850.jpg?_wi=1",
               imageAlt: "Dedicated teachers providing personalized instruction",
             },
             {
@@ -194,28 +194,28 @@ export default function HomePage() {
               id: "preschool",
               name: "Preschool (Ages 3–4)",
               price: "Inquiry",
-              imageSrc: "http://img.b2bpic.net/free-photo/full-shot-teacher-watching-kids-learn_23-2149389940.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/full-shot-teacher-watching-kids-learn_23-2149389940.jpg?_wi=1",
               imageAlt: "Preschool classroom with age-appropriate learning centers",
             },
             {
               id: "lower-school",
               name: "Lower School (K–2)",
               price: "Inquiry",
-              imageSrc: "http://img.b2bpic.net/free-photo/girls-explaining-exercise-boy_23-2147848796.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/girls-explaining-exercise-boy_23-2147848796.jpg?_wi=1",
               imageAlt: "Lower school students engaged in collaborative projects",
             },
             {
               id: "upper-lower",
               name: "Upper Lower School (3–5)",
               price: "Inquiry",
-              imageSrc: "http://img.b2bpic.net/free-photo/girl-sitting-classroom_23-2147658990.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/girl-sitting-classroom_23-2147658990.jpg?_wi=1",
               imageAlt: "Upper lower school students in advanced learning activities",
             },
             {
               id: "middle-school",
               name: "Middle School (6–8)",
               price: "Inquiry",
-              imageSrc: "http://img.b2bpic.net/free-photo/college-mates-studying-together_23-2149038407.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/college-mates-studying-together_23-2149038407.jpg?_wi=1",
               imageAlt: "Middle school students conducting hands-on experiments",
             },
           ]}
@@ -233,37 +233,37 @@ export default function HomePage() {
             {
               id: "1",
               name: "Sarah Johnson",
-              imageSrc: "http://img.b2bpic.net/free-photo/close-up-senior-couple-hugging-with-trees-background_23-2147562100.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/close-up-senior-couple-hugging-with-trees-background_23-2147562100.jpg?_wi=1",
               imageAlt: "Sarah Johnson testimonial",
             },
             {
               id: "2",
               name: "Michael Chen",
-              imageSrc: "http://img.b2bpic.net/free-photo/young-brunette-woman-wearing-casual-clothes-looking-away-side-with-smile-face-natural-expression-laughing-confident_839833-10725.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/young-brunette-woman-wearing-casual-clothes-looking-away-side-with-smile-face-natural-expression-laughing-confident_839833-10725.jpg?_wi=1",
               imageAlt: "Michael Chen testimonial",
             },
             {
               id: "3",
               name: "Emily Rodriguez",
-              imageSrc: "http://img.b2bpic.net/free-photo/polyamory-people-spending-time-together_23-2149301984.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/polyamory-people-spending-time-together_23-2149301984.jpg?_wi=1",
               imageAlt: "Emily Rodriguez testimonial",
             },
             {
               id: "4",
               name: "David Kim",
-              imageSrc: "http://img.b2bpic.net/free-photo/joyful-business-woman-with-coffee-cup_23-2148095746.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/joyful-business-woman-with-coffee-cup_23-2148095746.jpg?_wi=1",
               imageAlt: "David Kim testimonial",
             },
             {
               id: "5",
               name: "Jessica Patel",
-              imageSrc: "http://img.b2bpic.net/free-photo/close-up-shot-senior-couple-cuddling_23-2148333669.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/close-up-shot-senior-couple-cuddling_23-2148333669.jpg?_wi=1",
               imageAlt: "Jessica Patel testimonial",
             },
             {
               id: "6",
               name: "James O'Sullivan",
-              imageSrc: "http://img.b2bpic.net/free-photo/mature-woman-smiling_1149-601.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/mature-woman-smiling_1149-601.jpg?_wi=1",
               imageAlt: "James O'Sullivan testimonial",
             },
           ]}
