@@ -97,15 +97,15 @@ export default function AdmissionsPage() {
           buttonAnimation="slide-up"
           mediaItems={[
             {
-              imageSrc: "http://img.b2bpic.net/free-photo/positive-female-school-teacher-helping-curly-haired-girl-her-task_74855-16429.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/positive-female-school-teacher-helping-curly-haired-girl-her-task_74855-16429.jpg?_wi=4",
               imageAlt: "Modern classroom with students engaged in collaborative learning",
             },
             {
-              imageSrc: "http://img.b2bpic.net/free-photo/kids-exploring-together-nature_23-2149002874.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/kids-exploring-together-nature_23-2149002874.jpg?_wi=2",
               imageAlt: "Students exploring nature and outdoor education",
             },
             {
-              imageSrc: "http://img.b2bpic.net/free-photo/children-paint-eggs-mother-teaches-children-sitting-white-table_1157-46104.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/children-paint-eggs-mother-teaches-children-sitting-white-table_1157-46104.jpg?_wi=2",
               imageAlt: "Children engaged in creative arts and hands-on learning",
             },
           ]}
@@ -126,37 +126,37 @@ export default function AdmissionsPage() {
             {
               id: "1",
               name: "Sarah Johnson",
-              imageSrc: "http://img.b2bpic.net/free-photo/close-up-senior-couple-hugging-with-trees-background_23-2147562100.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/close-up-senior-couple-hugging-with-trees-background_23-2147562100.jpg?_wi=2",
               imageAlt: "Parent headshot professional portrait smiling",
             },
             {
               id: "2",
               name: "Michael Chen",
-              imageSrc: "http://img.b2bpic.net/free-photo/young-brunette-woman-wearing-casual-clothes-looking-away-side-with-smile-face-natural-expression-laughing-confident_839833-10725.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/young-brunette-woman-wearing-casual-clothes-looking-away-side-with-smile-face-natural-expression-laughing-confident_839833-10725.jpg?_wi=2",
               imageAlt: "Parent headshot professional portrait warm smile",
             },
             {
               id: "3",
               name: "Emily Rodriguez",
-              imageSrc: "http://img.b2bpic.net/free-photo/polyamory-people-spending-time-together_23-2149301984.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/polyamory-people-spending-time-together_23-2149301984.jpg?_wi=2",
               imageAlt: "Diverse parent portrait professional headshot smiling",
             },
             {
               id: "4",
               name: "David Kim",
-              imageSrc: "http://img.b2bpic.net/free-photo/joyful-business-woman-with-coffee-cup_23-2148095746.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/joyful-business-woman-with-coffee-cup_23-2148095746.jpg?_wi=2",
               imageAlt: "Parent professional headshot portrait smiling warmly",
             },
             {
               id: "5",
               name: "Jessica Patel",
-              imageSrc: "http://img.b2bpic.net/free-photo/close-up-shot-senior-couple-cuddling_23-2148333669.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/close-up-shot-senior-couple-cuddling_23-2148333669.jpg?_wi=2",
               imageAlt: "Parent portrait professional headshot warm smile",
             },
             {
               id: "6",
               name: "James O'Sullivan",
-              imageSrc: "http://img.b2bpic.net/free-photo/mature-woman-smiling_1149-601.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/mature-woman-smiling_1149-601.jpg?_wi=2",
               imageAlt: "Parent professional portrait headshot smiling",
             },
           ]}
